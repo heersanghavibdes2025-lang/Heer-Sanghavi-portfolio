@@ -1,0 +1,1416 @@
+/* COMMON CASE STUDY STYLING */
+
+
+/* Main Parent Div- bg pages*/
+
+.case-study {
+    width: 100%;
+    background-color: var(--cream);
+    padding: 4%;
+}
+
+
+
+/* SECTION 1: PROJECT INTRODUCTION & brief*/
+
+.project-intro {
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    padding-bottom: 20px;
+}
+
+
+/* Introduction Text */
+
+.intro-text {
+    width: 40%;
+}
+
+.project-category {
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.intro-text h1 {
+    font-size: clamp(40px, 5vw, 75px);
+    margin: 15px 0;
+}
+
+.intro-text h3 {
+    font-size: 24px;
+    margin: 20px 0 10px;
+}
+
+.intro-text p {
+    line-height: 1.6;
+}
+
+
+/* Hero Image */
+
+.hero-image {
+    width: 55%;
+    aspect-ratio: 4 / 5;
+    background-color: var(--peach);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+
+/* SECTION 2 AND 3: PROCESS AND OUTCOME */
+
+.project-process,
+.project-outcome {
+    padding: 40px 0;
+    border-top: 1px solid #70153640;
+}
+
+
+/* Common Section Text */
+
+.case-text {
+    margin-bottom: 25px;
+}
+
+.case-text h2 {
+    font-size: clamp(32px, 4vw, 55px);
+    margin-bottom: 10px;
+}
+
+.case-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+
+/* PROCESS IMAGE CONTAINER */
+
+.process-images {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* Horizontal Image Rows */
+
+.image-row {
+    display: flex;
+    gap: 20px;
+}
+
+
+/* Individual Image and Caption */
+
+.image-item {
+    flex: 1;
+    min-width: 0;
+}
+
+.image-item p {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+
+/* COMMON IMAGE CONTAINERS */
+
+.case-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-color: var(--peach);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.wide-image {
+    width: 100%;
+    aspect-ratio: 16 / 6;
+    background-color: var(--peach);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+
+/* AUTOMATIC SKETCH SLIDESHOW */
+
+.sketch-slideshow {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-color: var(--peach);
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.sketch-slideshow img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    animation: sketchFade 12s infinite;
+}
+
+.sketch-slideshow img:nth-child(2) {
+    animation-delay: 4s;
+}
+
+.sketch-slideshow img:nth-child(3) {
+    animation-delay: 8s;
+}
+
+@keyframes sketchFade {
+
+    0%,
+    30% {
+        opacity: 1;
+    }
+
+    33.33%,
+    100% {
+        opacity: 0;
+    }
+}
+
+
+/* Pause Slideshow on Hover */
+
+.sketch-slideshow:hover img {
+    animation-play-state: paused;
+}
+
+
+
+/* FINAL OUTCOME MOCKUPS */
+
+.outcome-images {
+    display: flex;
+    gap: 20px;
+}
+
+.outcome-column {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.outcome-column:first-child {
+    flex: 1.3;
+}
+
+.tall-image {
+    width: 100%;
+    flex: 1;
+    min-height: 200px;
+    background-color: var(--peach);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+
+/* FIT ACTUAL IMAGES INSIDE CONTAINERS */
+
+.hero-image img,
+.case-image img,
+.wide-image img,
+.tall-image img,
+.sketch-slideshow img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 768px) {
+
+    .project-intro {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .intro-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .image-row,
+    .outcome-images {
+        flex-direction: column;
+    }
+
+    .tall-image {
+        aspect-ratio: 4 / 5;
+    }
+
+}
+
+
+/* REDUCED MOTION PREFERENCE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sketch-slideshow img {
+        animation: none;
+    }
+
+    .sketch-slideshow img:first-child {
+        opacity: 1;
+    }
+
+}
+
+
+/*  KING'S STUDIO - CUSTOM CASE STUDY */
+
+
+/* SECTION 1: INTRODUCTION */
+
+.king-study .king-introduction {
+    padding-bottom: 30px;
+}
+
+.king-study .project-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15%;
+}
+
+.king-study .intro-text {
+    width: 35%;
+}
+
+.king-study .intro-text h1 {
+    font-size: clamp(45px, 6vw, 85px);
+    line-height: 1.05;
+    margin-bottom: 12px;
+}
+
+.king-study .project-category {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.king-study .intro-text h3 {
+    font-size: 24px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+.king-study .intro-text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* HERO IMAGE - AUTOMATIC HEIGHT */
+
+.king-study .hero-image {
+    width: 50%;
+    height: auto;
+    aspect-ratio: auto;
+    background-color: transparent;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.king-study .hero-image img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 65vh;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+
+
+/* SECTION 2: RESEARCH AND IDEATION */
+
+.king-study .king-process-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+}
+
+
+/* LEFT SIDE PROCESS IMAGES */
+
+.king-study .process-images {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-width: 0;
+}
+
+.king-study .image-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 20px;
+}
+
+.king-study .image-item {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* COMMON IMAGE CONTAINERS */
+
+.king-study .case-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    background-color: transparent;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.king-study .case-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left top;
+}
+
+
+/* SKETCH SLIDESHOW */
+
+.king-study .sketch-slideshow {
+    display: grid;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    background-color: transparent;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.king-study .sketch-slideshow img {
+    grid-area: 1 / 1;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    align-self: start;
+    object-fit: contain;
+}
+
+
+/* RESEARCH IMAGE FITTING */
+
+.king-study .process-images .case-image img,
+.king-study .research-row .case-image img,
+.king-study .process-images .sketch-slideshow img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: none;
+    margin: 0;
+    object-fit: contain;
+    object-position: center;
+}
+
+
+/* FINAL LOGO CONSTRUCTION */
+
+.king-study .logo-breakdown-item {
+    width: 100%;
+    min-width: 0;
+    align-self: center;
+}
+
+.king-study .logo-breakdown {
+    width: 100%;
+    height: auto;
+    background-color: transparent;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.king-study .logo-breakdown img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: left top;
+}
+
+
+/* IMAGE CAPTIONS */
+
+.king-study .image-item p,
+.king-study .logo-breakdown-item p {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin-top: 10px;
+    text-align: left;
+}
+
+
+/* SECTION 3: VISUAL IDENTITY */
+
+.king-study .king-identity {
+    width: 100%;
+    padding: 40px 0;
+    box-sizing: border-box;
+    border-top: 1px solid #70153640;
+}
+
+.king-identity .case-text {
+    margin-bottom: 30px;
+}
+
+
+/* COMMON ROW STRUCTURE */
+
+.king-identity-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    margin-top: 35px;
+    align-items: start;
+}
+
+.king-identity-block {
+    min-width: 0;
+    width: 100%;
+}
+
+.king-identity h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.king-identity img {
+    display: block;
+    max-width: 100%;
+    border-radius: 5px;
+    object-fit: contain;
+}
+
+
+/* PRIMARY LOGO */
+
+.king-primary-logo {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.king-primary-logo img {
+    width: 100%;
+    height: 100%;
+    max-width: 95%;
+    max-height: 370px;
+    object-fit: contain;
+}
+
+
+/* BLACK AND WHITE LOGO VARIATIONS */
+
+.king-logo-variations {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.king-logo-variations img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+}
+
+
+/* THREE COLOURED LOGO VARIATIONS */
+
+.king-colour-variations {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.king-colour-variations img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+}
+
+
+/* BRAND PATTERN SLIDESHOW */
+
+.king-pattern-slideshow {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.king-pattern-slideshow img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    animation: kingPatternFade 12s infinite;
+}
+
+.king-pattern-slideshow img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.king-pattern-slideshow img:nth-child(2) {
+    animation-delay: -8s;
+}
+
+.king-pattern-slideshow img:nth-child(3) {
+    animation-delay: -4s;
+}
+
+@keyframes kingPatternFade {
+    0%, 28% {
+        opacity: 1;
+    }
+
+    33.33%, 94.67% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.king-pattern-slideshow:hover img {
+    animation-play-state: paused;
+}
+
+
+/* COLOUR PALETTE */
+
+.king-colour-palette {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.king-colour-palette div {
+    width: 100%;
+    height: 100px;
+    border-radius: 5px;
+    border: 1px solid #70153630;
+}
+
+.king-colour-palette div:nth-child(1) {
+    background-color: #103D32;
+}
+
+.king-colour-palette div:nth-child(2) {
+    background-color: #C5A45D;
+}
+
+.king-colour-palette div:nth-child(3) {
+    background-color: #F5EFE2;
+}
+
+
+/* BRAND TYPOGRAPHY */
+
+.king-type-heading {
+    margin-top: 30px;
+}
+
+.king-typography {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.king-typography img {
+    width: 100%;
+    height: 165px;
+    object-fit: contain;
+}
+
+
+/* LABEL DESIGNS */
+
+.king-label-block {
+    margin-top: 40px;
+}
+
+.king-label-designs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    align-items: center;
+}
+
+.king-label-designs img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+
+/* RESPONSIVE VISUAL IDENTITY */
+
+@media (max-width: 768px) {
+
+    .king-identity-row,
+    .king-label-designs {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .king-primary-logo {
+        height: 300px;
+    }
+
+    .king-primary-logo img {
+        max-height: 280px;
+    }
+
+    .king-logo-variations img {
+        height: 150px;
+    }
+
+    .king-colour-variations img {
+        height: 120px;
+    }
+
+    .king-pattern-slideshow {
+        height: 280px;
+    }
+
+    .king-typography img {
+        height: 130px;
+    }
+
+    .king-label-designs img {
+        height: 240px;
+    }
+
+    .king-colour-palette div {
+        height: 75px;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .king-pattern-slideshow img {
+        animation: none;
+        opacity: 0;
+    }
+
+    .king-pattern-slideshow img:first-child {
+        opacity: 1;
+    }
+}
+  
+
+
+
+/* SECTION 4: FINAL OUTCOME */
+
+.king-study .king-outcome-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 15px;
+}
+
+
+/* LARGE MOCKUP */
+
+.king-study .main-mockup {
+    width: 100%;
+    height: auto;
+    background-color: transparent;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+/* FOUR SMALL MOCKUPS */
+
+.king-study .small-mockups {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 15px;
+}
+
+.king-study .mockup-tile {
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    background-color: transparent;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+/* AUTOMATIC MOCKUP IMAGE FITTING */
+
+.king-study .main-mockup img,
+.king-study .mockup-tile img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+/* BACK TO PROJECTS */
+
+.king-study .back-projects {
+    display: inline-block;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 768px) {
+
+    .king-study .project-intro {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .king-study .intro-text,
+    .king-study .hero-image {
+        width: 100%;
+    }
+
+    .king-study .king-process-grid,
+    .king-study .king-outcome-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .king-study .image-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+    .king-study .palette-pattern-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .king-study .identity-palette {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+   .king-study .image-row {
+    grid-template-columns: 1fr;
+}
+
+    .king-study .image-item {
+        width: 100%;
+    }
+
+    .king-study .logo-variations {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+    .king-study .king-process-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .king-study .image-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOOD FOR FOOD - CUSTOM CASE STUDY */
+
+
+/* SECTION 1: INTRODUCTION */
+
+.mood-study .mood-introduction {
+    padding-bottom: 30px;
+}
+
+.mood-study .project-intro {
+    justify-content: space-between;
+    gap: 15%;
+}
+
+.mood-study .intro-text {
+    width: 35%;
+}
+
+.mood-study .intro-text h1 {
+    font-size: clamp(45px, 6vw, 85px);
+    line-height: 1.05;
+    margin-bottom: 12px;
+}
+
+.mood-study .project-category {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.mood-study .intro-text p {
+    font-size: 16px;
+}
+
+
+/* HERO IMAGE */
+
+.mood-study .hero-image {
+    width: 50%;
+    height: auto;
+    aspect-ratio: auto;
+    background-color: transparent;
+}
+
+.mood-study .hero-image img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 65vh;
+    margin: 0 auto;
+}
+
+
+
+/* AUTOMATIC IMAGE CONTAINER FITTING */
+
+.mood-study .case-image {
+    height: auto;
+    aspect-ratio: auto;
+    background-color: transparent;
+}
+
+.mood-study .case-image img {
+    width: 100%;
+    height: auto;
+}
+
+
+
+/* SECTION 2: RESEARCH AND IDEATION */
+
+.mood-study .mood-research-grid {
+    display: grid;
+    grid-template-columns: 45fr 56fr;
+    align-items: start;
+    gap: 25px;
+}
+
+.mood-study .process-images {
+    min-width: 0;
+    gap: 20px;
+}
+
+.mood-study .image-row {
+    align-items: flex-start;
+}
+
+
+
+/* COLOUR PSYCHOLOGY */
+
+.mood-study .mood-colour-psychology {
+    margin-top: 30px;
+}
+
+.mood-study .mood-colour-psychology h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.mood-study .mood-colour-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.mood-study .mood-colour-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mood-study .mood-swatch {
+    width: 45px;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+    border-radius: 5px;
+}
+
+.mood-study .mood-colour-item h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.mood-study .mood-colour-item p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* PROJECT COLOURS */
+
+.mood-study .mood-green {
+    background-color: #819749;
+}
+
+.mood-study .mood-yellow {
+    background-color: #E4BD3E;
+}
+
+.mood-study .mood-red {
+    background-color: #BF5447;
+}
+
+.mood-study .mood-blue {
+    background-color: #6793B2;
+}
+
+
+
+/* SECTION 3: SYSTEM DEVELOPMENT */
+
+.mood-study .mood-development {
+    padding: 40px 0;
+    border-top: 1px solid #70153640;
+}
+
+.mood-study .mood-development-grid {
+    display: grid;
+    grid-template-columns: 40fr 60fr;
+    align-items: center;
+    gap: 25px;
+}
+
+/* LAYOUT SLIDESHOW - IMAGE FITTING */
+
+.mood-study .sketch-slideshow {
+    display: grid;
+    height: auto;
+    aspect-ratio: auto;
+    background-color: transparent;
+}
+
+.mood-study .sketch-slideshow img {
+    grid-area: 1 / 1;
+    position: relative;
+    width: 100%;
+    height: auto;
+    align-self: center;
+}
+
+
+
+/* DESIGN DECISIONS */
+
+.mood-study .mood-design-decisions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.mood-study .mood-decision {
+    background-color: var(--peach);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.mood-study .mood-decision h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.mood-study .mood-decision p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+
+/* SECTION 4: FINAL OUTCOME */
+
+.mood-study .mood-outcome-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    gap: 15px;
+}
+
+.mood-study .mood-small-mockups {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 0;
+}
+
+
+
+/* BACK TO PROJECTS */
+
+.mood-study .back-projects {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 768px) {
+
+    .mood-study .project-intro {
+        gap: 25px;
+    }
+
+    .mood-study .intro-text,
+    .mood-study .hero-image {
+        width: 100%;
+    }
+
+    .mood-study .mood-research-grid,
+    .mood-study .mood-development-grid,
+    .mood-study .mood-outcome-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mood-study .image-row {
+        flex-direction: row;
+    }
+
+    .mood-study .mood-colour-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mood-study .mood-design-decisions {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .mood-study .image-row {
+        flex-direction: column;
+    }
+
+    .mood-study .mood-colour-row {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+/*MR. SPARK'S ENERGY ADVENTURE*/
+
+
+/* INTRODUCTION */
+
+.spark-study .project-intro {
+    gap: 15%;
+    align-items: center;
+}
+
+.spark-study .intro-text {
+    width: 35%;
+}
+
+.spark-study .hero-image {
+    width: 50%;
+    aspect-ratio: auto;
+    background: transparent;
+}
+
+.spark-study .hero-image img {
+    width: 100%;
+    height: auto;
+    max-height: 72vh;
+    object-fit: contain;
+}
+
+.spark-study .project-category {
+    margin: 15px 0;
+}
+
+
+/* NATURAL IMAGE CONTAINERS */
+
+.spark-image {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.spark-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* RESEARCH AND IDEATION */
+
+.spark-research {
+    display: grid;
+    grid-template-columns: 55fr 45fr;
+    gap: 25px;
+    align-items: center;
+}
+
+
+/* CHARACTER DEVELOPMENT */
+
+.spark-characters {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.spark-character {
+    min-width: 0;
+}
+
+.spark-character img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 0 0;
+}
+
+.spark-character h3 {
+    font-size: 26px;
+    margin: 15px 0 10px;
+}
+
+.spark-character p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* COLOUR PALETTE AND ILLUSTRATION STYLE */
+
+.spark-visual-style {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 30px;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #70153640;
+    align-items: start;
+}
+
+.spark-visual-style h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.spark-visual-style p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+
+/* COLOUR SWATCHES */
+
+.spark-swatches {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.spark-swatches div {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 5px;
+    border: 1px solid #70153620;
+}
+
+
+/* FINAL OUTCOME */
+
+.spark-outcome {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 20px;
+    align-items: stretch;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.spark-outcome-main {
+    display: flex;
+}
+
+.spark-outcome-main .spark-image {
+    display: flex;
+    align-items: center;
+}
+
+.spark-outcome-main img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.spark-outcome-spreads {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* MR SPARK - FINAL OUTCOME ALIGNMENT */
+
+.spark-final-outcome {
+    width: 100%;
+    padding: 50px 5%;
+    box-sizing: border-box;
+}
+
+.spark-final-outcome .case-text {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 25px;
+}
+
+.spark-final-outcome .spark-outcome {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+/* BACK TO PROJECTS SPACING */
+
+.spark-study .back-projects {
+    display: inline-block;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 768px) {
+
+    .spark-study .project-intro {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .spark-study .intro-text,
+    .spark-study .hero-image {
+        width: 100%;
+    }
+
+    .spark-research,
+    .spark-characters,
+    .spark-visual-style,
+    .spark-outcome {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+/* COMMON HERO IMAGE INTERACTION */
+
+.case-study .hero-image {
+    overflow: visible;
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    animation: caseHeroEntry 2.8s ease-out both;
+}
+
+.case-study .project-intro .hero-image img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 72vh;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(243, 151, 65, 0.704);
+}
+
+
+
+/* HERO SLIDE IN */
+
+@keyframes caseHeroEntry {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

@@ -1,0 +1,982 @@
+/*Common styling */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --cream: #FFF5DE;
+    --peach: #FFE0BB;
+    --pink: #F6BCD5;
+    --burgundy: #701536;
+    --orange: #D94C16;
+    --soft-pink: #F3DFE9;
+--card-bg: #FFFBF5;
+--soft-shadow: 0 6px 14px rgba(112, 21, 54, 0.12);
+
+    --display-font: Georgia, serif;
+    --body-font: 'Inter', sans-serif;
+
+    --nav-height: 65px;
+    --lavender: #D9BCEB;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--nav-height);
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--burgundy);
+    background: var(--cream);
+    margin: 0;
+    padding: 0;
+}
+
+/* font samiliar across*/
+h1,
+h2,
+h3 {
+    font-family: var(--display-font);
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: var(--body-font);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+main {
+    padding-top: var(--nav-height);
+}
+
+/* buttons space,resume etc*/
+
+.button {
+    background-color: var(--orange);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #B83B10;
+}
+
+.button:active {
+    background-color: #962E0B;
+}
+
+/* navbar sticky*/
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--nav-height);
+    background: #fff1d2;
+    border: 1px solid var(--burgundy);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4%;
+    z-index: 10;
+
+}
+
+.nameonbar {
+    font-family: var(--display-font);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar nav {
+    display: flex;
+    gap: clamp(16px, 4vw, 60px);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/*colour changing effect*/
+
+.navbar nav a {
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a:focus,
+.navbar nav a.active {
+    color: var(--orange);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.navbar nav a:focus:not(:focus-visible) {
+    outline: none;
+}
+
+
+/*home sytling*/
+#home {
+    width: 100%;
+    min-height: calc(100svh - var(--nav-height));
+
+    background: linear-gradient(135deg,
+            var(--cream),
+            var(--peach),
+            var(--pink));
+
+    display: flex;
+    align-items: stretch;
+    gap: 5%;
+    padding: 5% 4%;
+}
+
+.home-text {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.intro {
+    font-family: var(--display-font);
+    font-style: italic;
+    font-size: clamp(30px, 3.5vw, 50px);
+    line-height: 1.1;
+}
+
+.home-text h1 {
+    font-size: clamp(42px, 6vw, 90px);
+    line-height: 1.05;
+    margin: 12px 0 6px;
+}
+
+.subtitle {
+    font-size: 17px;
+    letter-spacing: 1px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.home-description {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 400px;
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+.home-text .button {
+    margin-top: 30px;
+}
+
+
+/* home page img*/
+.home-images {
+    width: 45%;
+    position: relative;
+    min-height: clamp(260px ,47vw ,650px);
+}
+
+.home-images img {
+    position: absolute;
+    width: 50%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    border: 5px solid rgb(255, 255, 255);
+
+    box-shadow: 0 6px 16px #70153622;
+
+    transform: rotate(var(--angle));
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* img positions*/
+
+.home-images img:nth-child(1) {
+    top: 2%;
+    left: 0%;
+    --angle: -12deg;
+}
+
+.home-images img:nth-child(2) {
+    top:28%;
+    left: 43%;
+    --angle: 12deg;
+}
+
+.home-images img:nth-child(3) {
+    top: 60%;
+    left: 6%;
+    --angle: -12deg;
+}
+
+.home-images img:hover {
+    transform: rotate(0deg) scale(1.1);
+    box-shadow: 0 12px 25px #70153655;
+    z-index: 2;
+}
+
+
+/*about me section styling*/
+
+
+#about {
+    width: 100%;
+    min-height: calc(100svh - var(--nav-height));
+    background-color: var(--cream);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 5% 4%;
+    gap: 8%;
+}
+
+
+
+/*text animation chat*/
+
+/*text reading ani*/
+.about-text {
+    width: 50%;
+    color: black;
+    background-color: #fffdf7;
+    padding: 5%;
+    position: relative;
+    box-shadow: 8px 8px 0 var(--pink);
+    transform-origin: top center;
+    transition: color 0.5s ease;
+}
+
+.about-text p:hover {
+    color: var(--burgundy);
+}
+
+/*text reading ani ended*/
+
+
+.about-text::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 40%;
+    width: 20%;
+    height: 25px;
+    background-color: var(--peach);
+    transform: rotate(-3deg);
+}
+
+
+/* effects for paper moving*/
+
+@keyframes paper-swing {
+    0%, 100% {
+        transform: rotate(-3deg);
+    }
+
+    50% {
+        transform: rotate(3deg);
+    }
+}
+
+.about-text {
+    transform-origin: top center;
+    animation: paper-swing 3.5s ease-in-out infinite;
+}
+/*text animation over*/
+
+
+
+.about-text h2 {
+    font-size: clamp(40px, 5vw, 75px);
+    margin-bottom: 30px;
+    color: #701536;
+}
+
+.about-text p {
+    line-height: 1.7;
+    
+}
+
+/*EDUCATION*/
+
+.education {
+    margin-top: 30px;
+    border-left: 3px solid var(--burgundy);
+    padding-left: 15px;
+}
+
+.education h4 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.education h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.education p {
+    font-size: 15px;
+}
+
+
+
+.about-text .button {
+    float: right;
+    margin-top: 30px;
+}
+
+/* About Me Photograph */
+
+.about-visual {
+    width: 38%;
+}
+
+.about-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 6px solid white;
+    box-shadow:
+        10px 8px 0 var(--peach);
+    transition: box-shadow 0.4s ease;
+
+    /*softglo effect*/
+}
+
+.about-photo:hover {
+    box-shadow:
+        -10px -8px 0 var(--pink),
+        10px 8px 0 var(--peach),
+        0 0 35px rgba(245, 92, 32, 0.3);
+}
+
+/* Changing Interest Text */
+
+.interests {
+    background-color: var(--lavender);
+    border-radius: 5px;
+    margin-top: 30px;
+    height: 100px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.interests span {
+    position: absolute;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: clamp(18px, 2.5vw, 38px);
+    opacity: 0;
+
+    background-image: linear-gradient(
+        to right,
+        #B83D70 50%,
+        black 50%
+    );
+
+    background-size: 200% 100%;
+    background-position: 100% 0;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation:
+        changeText 18s infinite steps(1),
+        changeColor 18s infinite linear;
+}
+
+.interests span:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.interests span:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.interests span:nth-child(3) {
+    animation-delay: 6s;
+}
+
+.interests span:nth-child(4) {
+    animation-delay: 9s;
+}
+
+.interests span:nth-child(5) {
+    animation-delay: 12s;
+}
+
+.interests span:nth-child(6) {
+    animation-delay: 15s;
+}
+
+@keyframes changeText {
+    0% {
+        opacity: 1;
+    }
+
+    16.6667%, 100% {
+        opacity: 0;
+    }
+}
+
+@keyframes changeColor {
+    0% {
+        background-position: 100% 0;
+    }
+
+    11.111% {
+        background-position: 0% 0;
+    }
+
+    100% {
+        background-position: 0% 0;
+    }
+}
+/*INTEREST over*/
+
+
+
+/* About Me Responsive Styling */
+
+@media (max-width: 768px) {
+    #about {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .about-text,
+    .about-visual {
+        width: 100%;
+    }
+
+    .about-text .button {
+        float: none;
+        margin-top: 30px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .interests span {
+        animation: none;
+    }
+
+    .interests span:first-child {
+        opacity: 1;
+    }
+}
+
+/* Projects Section */
+
+
+#projects {
+    width: 100%;
+    min-height: calc(100svh - var(--nav-height));
+    background-color: var(--cream);
+    padding: 5% 4%;
+}
+
+/* Projects Heading */
+
+.projects-heading h2 {
+    font-size: clamp(40px, 5vw, 75px);
+    margin-bottom: 25px;
+}
+
+/* Pink Gallery Parent Div */
+
+.project-window {
+    width: 100%;
+    background-color: #ffdbe8;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Gallery Arrows */
+
+.left-arrow,
+.right-arrow {
+    position: absolute;
+    top: calc(50% + 20px);
+    transform: translateY(-50%);
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--burgundy);
+    z-index: 2;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 44px;
+    transition: transform 0.3s ease;
+}
+
+.left-arrow {
+    left: 5px;
+}
+
+.right-arrow {
+    right: 5px;
+}
+
+.left-arrow:hover {
+    transform: translate(-3px, -50%);
+}
+
+.right-arrow:hover {
+    transform: translate(3px, -50%);
+}
+
+
+
+
+
+/* Dark Pink Top Strip */
+
+.window-bar {
+    width: 100%;
+    height: 40px;
+    background-color: #ffc3dd;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-left: 18px;
+}
+
+.mac-dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+}
+
+.mac-dot.red {
+    background-color: #FF605C;
+}
+
+.mac-dot.yellow {
+    background-color: #FFBD44;
+}
+
+.mac-dot.green {
+    background-color: #28C840;
+}
+
+/*strip done*/
+
+
+/* Horizontally Scrolling Gallery */
+
+.project-gallery {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 55px 50px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.project-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+/* Individual Project Cards */
+
+.project-card {
+    width: calc((100% - 60px) / 4);
+    min-width: 180px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform: scale(0.90);
+    background: #FFF5DE;
+    border: 1px solid rgba(186, 27, 85, 0.496);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Project Images */
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+/* Project Name and Year */
+
+.project-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 5px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Project Hover Enlargement and glow */
+
+.project-card:hover {
+    transform: scale(1.12);
+    box-shadow: 0 0 10px #ff7fae6b;
+}
+
+/* Software Bar */
+
+.software-heading {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--burgundy);
+    margin: 0;
+    margin-right: 25px;
+    text-align: left;
+    line-height: 1.2;
+}
+
+.software-bar {
+    width: 100%;
+    background-color: var(--peach);
+    border-radius: 20px;
+    margin-top: 30px;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+/* Individual Software Icon Divs */
+
+.software-icon {
+    width: 60px;
+    height: 60px;
+    background-color: var(--cream);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Software Icon Hover Enlargement  and glow*/
+
+.software-icon:hover {
+    transform: translateY(-8px) scale(1.25);
+    box-shadow: 0 5px 6px -3px rgba(255, 183, 110, 0.35),
+        /*drop shadow*/
+        0 6px 5px -3px rgba(255, 182, 56, 0.9);
+    /*glow*/
+}
+
+
+.software-icon img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+}
+
+/* coming soon projects*/
+
+/* Image Parent Container */
+
+.coming-soon-image {
+    position: relative;
+}
+
+/* Coming Soon Label */
+
+.coming-soon-label {
+    position: absolute;
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--burgundy);
+    color: var(--cream);
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Disable Hover Enlargement */
+
+.coming-soon:hover {
+    transform: scale(0.92);
+    box-shadow: none;
+    cursor: default;
+}
+
+
+
+/*connect page styling*/
+
+#contact {
+    width: 100%;
+    min-height: calc(100svh - var(--nav-height));
+    background: linear-gradient(135deg,
+        var(--cream),
+        var(--peach),
+        var(--pink));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6%;
+    padding: 5% 4%;
+}
+
+/* Left Side */
+
+.contact-text {
+    width: 46%;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-text h2 {
+    font-size: clamp(40px, 5vw, 75px);
+    margin-bottom: 25px;
+}
+
+.contact-text p {
+    font-size: clamp(16px, 1.3vw, 20px);
+    line-height: 1.7;
+}
+
+/* Contact Details */
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(112, 21, 54, 0.25);
+}
+
+.contact-details h3 {
+    font-family: var(--body-font);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.contact-info h3:not(:first-child) {
+    margin-top: 30px;
+}
+
+.contact-socials a {
+    display: inline-block;
+    margin-right: 25px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.contact-details a:hover {
+    color: var(--orange);
+}
+
+/*  Form Container */
+
+.contact-form {
+    width: 48%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 8px 20px rgba(112, 21, 54, 0.10);
+}
+
+/* Form Layout */
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Form Labels */
+
+.contact-form label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Form Fields */
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8C2CA;
+    border-radius: 5px;
+    font-family: var(--body-font);
+    font-size: 15px;
+    color: var(--burgundy);
+    background-color: white;
+    margin-bottom: 8px;
+}
+
+/* Message Box */
+
+.contact-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Selected Form Field */
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 1px solid var(--burgundy);
+    border-color: var(--burgundy);
+}
+
+/* Submit Button */
+
+.contact-form .button {
+    align-self: flex-start;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Responsive Contact Section */
+
+@media (max-width: 768px) {
+
+    #contact {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-text,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+
+    .contact-details {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* Thank You Popup */
+
+#thank-you-popup {
+    position: fixed;
+    margin: auto;
+    width: 90%;
+    max-width: 600px;
+    padding: 60px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--cream);
+    color: var(--burgundy);
+    text-align: center;
+    animation: popup-appear 0.3s ease;
+}
+
+#thank-you-popup h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+#thank-you-popup p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+#thank-you-popup::backdrop {
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+@keyframes popup-appear {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/*typography*/
+/*home page*/
+#home h1 {
+    font-size: clamp(48px, 6vw, 90px);
+    line-height: 1.05;
+}
+
+#home .subtitle {
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin-top: 16px;
+}
+
+/*about me page*/
+#about h2 {
+    font-size: clamp(36px, 4vw, 60px);
+    line-height: 1.1;
+}
+
+#about p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/*contact page*/
+#contact h2 {
+    font-size: clamp(36px, 4vw, 60px);
+    line-height: 1.1;
+}
+
+#contact p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+#contact h3 {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+

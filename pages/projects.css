@@ -1,0 +1,417 @@
+/* Social Media Section main div */
+
+.social-section {
+    width: 100%;
+    min-height: calc(80svh - var(--nav-height));
+    background: linear-gradient(135deg,
+            var(--cream),
+            var(--peach),
+            var(--pink));
+    padding: 3% 4% 2%;
+}
+
+
+/* Project Heading */
+
+.project-heading h1 {
+    font-size: clamp(40px, 5vw, 75px);
+    margin-bottom: 15px;
+}
+
+.project-heading p {
+    max-width: 750px;
+    font-size: clamp(16px, 1.3vw, 20px);
+    line-height: 1.6;
+}
+
+
+/* Gallery Parent */
+
+.social-gallery-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+
+/* Scrolling Gallery */
+
+.social-gallery {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    gap: 15px;
+    padding: 20px 10px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    align-items: flex-start;
+}
+
+.social-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* Individual post Card */
+
+.social-card {
+    width: calc((100% - 45px) / 4);
+    min-width: 180px;
+    flex-shrink: 0;
+}
+
+
+/* White Image Frame */
+
+.social-frame {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    aspect-ratio: 1/1;
+    background-color: var(--peach);
+    border: 5px solid white;
+    border-radius: 10px;
+    box-shadow: 4px 6px 12px #dd367320;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+
+/* Post Information */
+
+.social-card h3 {
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.social-card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* Gallery Arrows */
+
+.gallery-arrow {
+    font-size: 26px;
+    color: var(--burgundy);
+    flex-shrink: 0;
+    transition: color 0.3s;
+}
+
+.gallery-arrow:hover,
+.gallery-arrow:active {
+    color: var(--orange);
+}
+
+
+/* Back to Projects */
+
+.back-projects {
+    display: block;
+    text-align: left;
+    width: fit-content;
+    margin: 20px 0 0 0;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.back-projects:hover,
+.back-projects:active {
+    color: var(--orange);
+    text-decoration: underline;
+}
+
+
+/* Common Project Connect Section */
+
+.project-connect {
+    width: 100%;
+    min-height: 25vh;
+    background-color: var(--burgundy);
+    color: var(--cream);
+    padding: 30px 4%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    gap: 15px;
+}
+
+.project-connect p {
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.project-connect h2 {
+    font-size: clamp(28px, 3.5vw, 50px);
+}
+
+
+
+
+
+
+/* Beyond digitial works*/
+
+/* Main Background */
+
+.art-section {
+    width: 100%;
+    background: linear-gradient(135deg,
+            var(--cream),
+            var(--peach),
+            var(--pink));
+    padding: 4% 4%;
+}
+
+
+/* Category Navigation bar  */
+
+.art-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin: 30px 0;
+    padding: 15px 0;
+
+    position: sticky;
+    top: var(--nav-height);
+    z-index: 5;
+    background-color: var(--cream);
+}
+
+/*text of nav bar*/
+
+.art-nav a {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--burgundy);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.art-nav a:hover,
+.art-nav a:active,
+.art-nav a:focus {
+    color: var(--orange);
+    text-decoration: none;
+}
+
+.art-nav a:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* Individual Category Parent Div */
+
+.art-category {
+    width: 100%;
+    scroll-margin-top: 75px;
+    padding: 25px 0;
+}
+
+
+/* Child Div 1 - Text */
+
+.art-text h2 {
+    font-size: clamp(32px, 4vw, 55px);
+    margin-bottom: 10px;
+}
+
+.art-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* Child Div 2 - Artwork */
+
+.art-content {
+    margin-top: 15px;
+    text-align: left;
+}
+
+
+/* Gallery and Arrows Parent */
+
+.art-gallery-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* Horizontal Scrolling Gallery */
+
+.art-gallery {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    gap: 25px;
+    padding: 25px 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.art-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* Individual Artwork Frame */
+
+.art-frame {
+   width: fit-content;
+height: 300px;
+flex-shrink: 0;
+    background-color: var(--peach);
+    border: 6px solid white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 4px 6px 12px #70153620;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+/* Actual Images */
+
+.art-frame img {
+    width: auto;
+    height: 100%;
+    max-width: none;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* Artwork Hover */
+
+.art-frame:hover {
+    transform: scale(1.06);
+    box-shadow: 6px 10px 20px #70153635;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* Gallery Arrows */
+
+.art-gallery-wrapper .gallery-arrow {
+    font-size: 28px;
+    color: var(--burgundy);
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+
+.media-card {
+    width: fit-content;
+    flex-shrink: 0;
+}
+
+.media-card .art-frame {
+    width: fit-content;
+}
+
+.media-card h3 {
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+
+/* Smaller Screens */
+
+@media (max-width: 768px) {
+
+    .art-nav {
+        gap: 20px;
+    }
+
+    .art-category {
+        min-height: auto;
+        padding: 40px 0;
+    }
+
+    .art-frame,
+    .media-card {
+        width: 65%;
+    }
+
+    .media-card .art-frame {
+        width: 100%;
+    }
+
+    .art-frame img {
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .mural-gallery {
+        flex-direction: column;
+    }
+
+    .mural-gallery .art-frame {
+        width: 100%;
+    }
+
+}
+
+/* FIXED PROJECT NAVIGATION */
+/* page changing arrows*/
+
+.project-nav-arrow {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--burgundy);
+    color: var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    text-decoration: none;
+    z-index: 100;
+    transition: background-color 0.3s;
+}
+
+.previous-project {
+    left: 12px;
+}
+
+.next-project {
+    right: 12px;
+}
+
+.project-nav-arrow:hover {
+    background-color: var(--orange);
+}
+
+.previous-project::before {
+    content: "\2190";
+    color: #FFF5DE;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.next-project::before {
+    content: "\2192";
+    color: #FFF5DE;
+    font-size: 24px;
+    font-weight: bold;
+}

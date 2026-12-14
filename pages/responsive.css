@@ -1,0 +1,484 @@
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+
+    #home,
+    #about,
+    #projects,
+    #contact {
+        min-height: auto;
+        padding: 40px 5%;
+    }
+
+    .navbar nav {
+        gap: 25px;
+    }
+
+    .home-images {
+        min-height: clamp(280px, 42vw, 460px);
+    }
+
+    .project-card {
+        width: calc((100% - 20px) / 2);
+        min-width: 0;
+    }
+
+    .software-bar {
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 20px;
+    }
+
+    .social-card {
+        width: calc((100% - 15px) / 2);
+        min-width: 0;
+    }
+
+    .art-frame img {
+        max-width: 100%;
+        object-fit: contain;
+    }
+}
+
+
+/* MOBILE RESPONSIVENESS*/
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+
+    :root {
+        --nav-height: 96px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        padding: 8px 3%;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+
+    /* HOMEPAGE */
+
+    #home {
+        flex-direction: column;
+        gap: 30px;
+        padding: 35px 6%;
+    }
+
+    .home-text {
+        width: 100%;
+    }
+
+    #home h1 {
+        font-size: clamp(36px, 8vw, 60px);
+    }
+
+    .home-images {
+        width: 100%;
+        max-width: 480px;
+        align-self: center;
+        min-height: 0;
+        aspect-ratio: 1 / 1.1;
+    }
+
+    .home-images img {
+        width: 47%;
+    }
+
+    .home-images img:nth-child(1) {
+        left: 4%;
+    }
+
+    .home-images img:nth-child(2) {
+        left: 47%;
+    }
+
+    .home-images img:nth-child(3) {
+        top: 57%;
+        left: 9%;
+    }
+
+
+    /* ABOUT ME */
+
+    #about {
+        flex-direction: column;
+        gap: 35px;
+        padding: 35px 6%;
+    }
+
+    .about-text,
+    .about-visual {
+        width: 100%;
+    }
+
+    .about-text {
+        padding: 24px;
+        animation: none;
+        transform: none;
+    }
+
+    .about-visual {
+        max-width: 480px;
+        align-self: center;
+    }
+
+    #about h2 {
+        font-size: clamp(32px, 6vw, 48px);
+    }
+
+    .interests {
+        height: 80px;
+    }
+
+    .interests span {
+        font-size: clamp(17px, 4vw, 26px);
+        text-align: center;
+    }
+
+
+    /* PROJECTS */
+
+    #projects {
+        padding: 35px 6%;
+    }
+
+    .projects-heading h2 {
+        font-size: clamp(32px, 6vw, 48px);
+    }
+
+    .project-gallery {
+        padding: 25px 35px;
+    }
+
+    .project-card {
+        transform: none;
+    }
+
+    .software-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+
+    /* CONTACT */
+
+    #contact {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+        padding: 35px 6%;
+    }
+
+    .contact-text,
+    .contact-form {
+        width: 100%;
+    }
+
+    #contact h2 {
+        font-size: clamp(32px, 6vw, 48px);
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+
+    .contact-details {
+        flex-wrap: wrap;
+        gap: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        font-size: 16px;
+    }
+
+    #thank-you-popup {
+        max-width: 90vw;
+        padding: 25px;
+    }
+
+
+    /* SOCIAL MEDIA AND BEYOND DIGITAL */
+
+    .social-section,
+    .art-section {
+        padding: 30px 6%;
+    }
+
+    .project-heading h1 {
+        font-size: clamp(32px, 7vw, 48px);
+    }
+
+    .art-nav {
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        position: static;
+    }
+
+    .art-nav a {
+        font-size: 14px;
+    }
+
+    .art-category {
+        min-height: auto;
+        scroll-margin-top: 15px;
+    }
+
+    .art-text h2 {
+        font-size: clamp(28px, 6vw, 40px);
+    }
+
+    .art-frame {
+        height: 220px;
+        max-width: 100%;
+    }
+
+    .art-frame img {
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+    .mural-gallery .art-frame {
+        width: 100%;
+        height: auto;
+    }
+
+    .mural-gallery .art-frame img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* COMMON CASE STUDIES */
+
+    .case-study {
+        padding: 30px 6%;
+    }
+
+    .case-study .project-intro {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .case-study .intro-text,
+    .case-study .hero-image {
+        width: 100%;
+    }
+
+    .case-study .intro-text h1 {
+        font-size: clamp(32px, 7vw, 48px);
+    }
+
+    .case-study .hero-image {
+        aspect-ratio: auto;
+    }
+
+    .case-study .project-intro .hero-image img {
+        max-height: 55vh;
+    }
+
+    .case-text h2 {
+        font-size: clamp(28px, 6vw, 40px);
+    }
+
+    .case-text p {
+        font-size: 16px;
+    }
+
+
+    /* KING'S STUDIO */
+
+    .king-study .king-process-grid,
+    .king-study .king-outcome-grid,
+    .king-identity-row,
+    .king-label-designs {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .king-study .logo-breakdown-item {
+        max-width: 520px;
+        justify-self: center;
+    }
+
+
+    /* MOOD FOR FOOD */
+
+    .mood-study .mood-research-grid,
+    .mood-study .mood-development-grid,
+    .mood-study .mood-outcome-grid,
+    .mood-study .mood-design-decisions {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+
+    /* MR SPARK'S ADVENTURE */
+
+    .spark-research,
+    .spark-characters,
+    .spark-visual-style,
+    .spark-outcome {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .spark-final-outcome {
+        padding: 35px 0;
+    }
+
+
+    /* PROJECT FOOTER */
+
+    .project-connect {
+        padding: 35px 6%;
+        min-height: auto;
+    }
+
+    .project-connect h2 {
+        font-size: clamp(28px, 6vw, 40px);
+    }
+
+
+    /* PROJECT NAVIGATION ARROWS */
+
+    .project-nav-arrow {
+        top: auto;
+        bottom: 14px;
+        transform: none;
+        width: 40px;
+        height: 40px;
+    }
+
+    .previous-project {
+        left: 8px;
+    }
+
+    .next-project {
+        right: 8px;
+    }
+
+    body:has(.project-nav-arrow) main {
+        padding-bottom: 56px;
+    }
+}
+
+
+/* SMALL MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .project-card,
+    .social-card {
+        width: 100%;
+    }
+
+    .project-gallery {
+        padding: 20px 35px;
+        gap: 12px;
+    }
+
+    .software-bar {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .software-icon {
+        width: 46px;
+        height: 46px;
+    }
+
+    .about-text {
+        padding: 20px;
+    }
+
+    .king-study .image-row {
+        grid-template-columns: 1fr;
+    }
+
+    .king-primary-logo {
+        height: 240px;
+    }
+
+    .king-primary-logo img {
+        max-height: 220px;
+    }
+
+    .king-logo-variations img,
+    .king-colour-variations img {
+        height: 100px;
+    }
+
+    .king-pattern-slideshow {
+        height: 230px;
+    }
+
+    .king-typography img {
+        height: 110px;
+    }
+
+    .king-label-designs img {
+        height: auto;
+    }
+
+    .mood-study .image-row {
+        flex-direction: column;
+    }
+
+    .mood-study .image-item {
+        width: 100%;
+    }
+
+    .spark-swatches {
+        gap: 6px;
+    }
+
+    .art-frame {
+        height: 190px;
+    }
+
+    .mural-gallery .art-frame {
+        height: auto;
+    }
+}
+
+
+/*TOUCHSCREEN INTERACTIONS */
+
+@media (max-width: 1024px) and (hover: none) {
+
+    .project-card:hover,
+    .coming-soon:hover,
+    .art-frame:hover,
+    .software-icon:hover {
+        transform: none;
+    }
+
+    .home-images img:hover {
+        transform: rotate(var(--angle));
+    }
+}
